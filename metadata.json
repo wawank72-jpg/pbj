@@ -1,0 +1,6 @@
+{
+  "name": "SiapE-Purchasing — Panduan & Formulir PBJ",
+  "description": "Panduan tahapan PBJ pemerintah metode e-purchasing Katalog Elektronik V6 berdasarkan Perpres 46/2025, PerLKPP 2/2026, dan Kepka LKPP 177/2024 serta 93/2025, lengkap dengan daftar periksa dan generator draf formulir untuk PPK dan PP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
